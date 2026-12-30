@@ -32,8 +32,22 @@ flowchart LR
 
 Excel financial modelling, financial-statement analysis, operating-expense forecasting and team-based equity research.
 
+## Historical valuation conclusion
+
+| Metric | Value |
+|---|---:|
+| Valuation date | 24 December 2025 |
+| Closing share price on valuation date | RM 13.60 |
+| Team target price (12-month horizon) | RM 11.37 |
+| Implied downside | 16.40% |
+| Team recommendation at the time | Sell |
+
+These figures reflect the team’s historical conclusion as of 24 December 2025, not the current market price or a current investment recommendation.
+
+## Report availability
+
+The original Research Challenge report and shared financial model are not uploaded. Public distribution of competition reports requires prior written permission from CFA Institute under its [Research Challenge participation agreement](https://www.cfainstitute.org/sites/default/files/-/media/documents/support/research-challenge/challenge/research-challenge-participation-agreement.pdf). Eligible recruitment-related sharing may be arranged directly under the applicable rules.
+
 ## Reference
 
 [TNB Investor Relations](https://www.tnb.com.my/investors/) — public financial disclosures and annual reports are a starting point for independent analysis.
-
-The original competition report and shared financial model are not reproduced here.
